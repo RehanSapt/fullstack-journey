@@ -19,4 +19,4 @@ Saya Merupakan Mahasiswa Aktif di Politeknik Negeri Malang. saya memiliki ketert
 ## Link
 
 - link Jobsheet-01 : https://github.com/RehanSapt/fullstack-journey/tree/main/jobsheet-01
-- link tugas-mandiri-01 : https://github.com/RehanSapt/fullstack-journey/tree/main/tugas-mandiri-01
+- link tugas-mandiri-01 q: https://github.com/RehanSapt/fullstack-journey/tree/main/tugas-mandiri-01
