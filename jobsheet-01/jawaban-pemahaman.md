@@ -36,9 +36,9 @@ Alasan tidak perlu mengunggahnya:
    git clone Mengunduh salinan repository dari GitHub ke komputer lokal untuk pertama kali.
 7. Contoh commit yang benar:
 
-- Menambahkan halaman login.
+- feat: Menambahkan halaman login.
   Alasan: Pesan menjelaskan perubahan secara spesifik, yaitu penambahan halaman login.
-- Memperbaiki bug pada fitur registrasi.
+- fix: Memperbaiki bug pada fitur registrasi.
   Alasan: Pesan menjelaskan bagian yang diperbaiki dan tujuan perubahan.
   Contoh commit yang salah:
 - Update.

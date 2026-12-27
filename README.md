@@ -1,14 +1,8 @@
-# PORFIL SAYA
+# PROFIL SAYA
 
-Halo, saya Rehan Saputra.
-Saya Merupakan Mahasiswa Aktif di Politeknik Negeri Malang. saya memiliki ketertarikan yang sangat kuat mengenai bidang Website.
+Halo, saya Mochammad Aldiansah Rehan Saputra, seorang Junior Full-Stack Web Developer yang berfokus membangun aplikasi web yang cepat, responsif, dan mudah diskalakan. saya membantu bisnis maupun startup mengubah ide kompleks menjadi produk digital yang fungsional dan ramah pengguna. Saya selalu mengutamakan kode yang bersih, keamanan sistem, serta performa optimal di setiap proyek yang saya kerjakan.
 
-## Tujuan Belajar
-
-- menjadi fullstack web developer
-- membangun proyek portofolio di GitHub
-
-## Teknologi yang saya Pelajari
+## Skill saya
 
 1. HTML dan CSS
 2. JavaScript
@@ -19,4 +13,4 @@ Saya Merupakan Mahasiswa Aktif di Politeknik Negeri Malang. saya memiliki ketert
 ## Link
 
 - link Jobsheet-01 : https://github.com/RehanSapt/fullstack-journey/tree/main/jobsheet-01
-- link tugas-mandiri-01 q: https://github.com/RehanSapt/fullstack-journey/tree/main/tugas-mandiri-01
+- link tugas-mandiri-01 : https://github.com/RehanSapt/fullstack-journey/tree/main/tugas-mandiri-01
