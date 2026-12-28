@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan Formulir</title>
+  </head>
+  <body>
+    <h1>Formulir Pendaftaran Kelas</h1>
+
+    <form action="#" method="post">
+      <p>
+        <label for="nama">Nama Lengkap</label><br />
+        <input
+          type="text"
+          id="nama"
+          name="nama"
+          placeholder="Nama Anda"
+          required
+        />
+      </p>
+      <p>
+        <label for="email">Email</label><br />
+        <input type="email" id="email" required />
+      </p>
+      <p>
+        <label for="lahir">Tanggal Lahir</label><br />
+        <input type="date" id="lahir" name="lahir" />
+      </p>
+
+      <fieldset>
+        <legend>Jenis Kelas</legend>
+        <input type="radio" id="pagi" name="kelas" value="pagi" checked />
+        <labek for="pagi">Pagi</labek>
+        <input type="radio" id="malam" name="kelas" value="malam" />
+        <labek for="malam">Malam</labek>
+      </fieldset>
+
+      <p>
+        <label for="topik">Topik Favorite</label><br />
+        <select name="topik" id="topik">
+          <option value="">-- Pilih Topik --</option>
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+          <option value="javaScript">JavaScript</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="pesan">Pesan</label><br />
+        <textarea name="pesan" id="pesan" rows="4" cols="40"></textarea>
+      </p>
+
+      <p>
+        <input type="checkbox" id="setuju" name="setuju" required />
+        <label for="setuju">Saya setuju dengan ketentuan kelas</label>
+      </p>
+
+      <p>
+        <label for="password">Password</label>
+        <input type="password" id="password" nama="password" required />
+      </p>
+
+      <p>
+        <label for="umur">Umur</label>
+        <input type="number" id="umur" name="umur" min="1" max="100" />
+      </p>
+      <button type="submit">Kirim</button>
+      <button type="reset">Hapus isian</button>
+    </form>
+  </body>
+</html>
