@@ -42,7 +42,9 @@ Contoh: Cara membuat mi instan.
 3. Tambahkan bumbu.
 4. Sajikan.
 
-5. Mengapa tabel tidak boleh dipakai untuk mengatur tata letak halaman? Apa fungsi <th> dan <thead>?
+Atau contoh lain seperti Teks Prosedur
+
+6. Mengapa tabel tidak boleh dipakai untuk mengatur tata letak halaman? Apa fungsi <th> dan <thead>?
    Tabel tidak boleh digunakan untuk mengatur tata letak halaman karena tabel dibuat khusus untuk menyajikan data dalam bentuk baris dan kolom. Penggunaan tabel untuk layout membuat struktur HTML kurang rapi, sulit disesuaikan dengan berbagai ukuran layar, dan kurang baik dari sisi aksesibilitas.
 
 Fungsi:
