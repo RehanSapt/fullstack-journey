@@ -14,3 +14,5 @@ Halo, saya Mochammad Aldiansah Rehan Saputra, seorang Junior Full-Stack Web Deve
 
 - link Jobsheet-01 : https://github.com/RehanSapt/fullstack-journey/tree/main/jobsheet-01
 - link tugas-mandiri-01 : https://github.com/RehanSapt/fullstack-journey/tree/main/tugas-mandiri-01
+- link Jobsheet-02 : https://github.com/RehanSapt/fullstack-journey/tree/main/jobsheet-02
+- link tugas-mandiri-02 : https://github.com/RehanSapt/fullstack-journey/tree/main/tugas-mandiri-02
