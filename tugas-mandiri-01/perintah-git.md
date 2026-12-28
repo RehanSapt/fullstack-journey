@@ -10,7 +10,7 @@
 4. git switch -c: Digunakan untuk membuat cabang baru sekaligus langsung berpindah ke cabang tersebut.
    Contoh :
    git switch -c fitur-login
-5. git marge: Digunakan untuk menggabungkan perubahan dari satu branch ke branch yang sedang aktif.
+5. git merge: Digunakan untuk menggabungkan perubahan dari satu branch ke branch yang sedang aktif.
    Contoh :
    git switch main
    git merge fitur-login
