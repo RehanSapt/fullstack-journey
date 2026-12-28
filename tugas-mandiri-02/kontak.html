@@ -25,6 +25,39 @@
           <input type="radio" id="saran" name="saran" value="saran" />
           <labek for="saran">saran</labek>
         </fieldset>
+
+        <p>
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" name="nama" placeholder />
+        </p>
+
+        <p>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder />
+        </p>
+
+        <p>
+          <label for="topik">Topik</label><br />
+          <select name="topik" id="topik">
+            <option value="">-- Pilih Topik --</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javaScript">JavaScript</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="pesan">Pesan</label><br />
+          <textarea name="pesan" id="pesan" rows="4" cols="40"></textarea>
+        </p>
+
+        <p>
+          <input type="checkbox" id="setuju" name="setuju" required />
+          <label for="setuju">Pesan yang Saya kirim benar adanya</label>
+        </p>
+
+        <button type="submit">Kirim</button>
+        <button type="reset">Hapus isian</button>
       </form>
     </main>
   </body>
