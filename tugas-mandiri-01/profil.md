@@ -11,7 +11,7 @@
 
 ## Target Karier
 
-Bisa masuk diIndustri sebagai Fullstack Web Dev
+Bisa masuk di Industri sebagai Fullstack Web Dev
 
 ## Jam Belajar
 
