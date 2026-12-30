@@ -3,31 +3,123 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Belajar CSS</title>
+    <title>Latihan CSS</title>
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
 
+    <!-- Style eksternal -->
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <p>line holder</p>
-
-    <p class="pengantar">ini pengantar</p>
-
-    <h2>judul h2</h2>
-    <h3>judul h3</h3>
-
-    <div class="menu">
-      <a href="#">ini</a>
-    </div>
-
-    <div class="daftar-materi">
-      <li>
-        <ul>
-          HTML
+    <header class="kepala">
+      <h1>Kelas Fullstack</h1>
+      <nav>
+        <ul class="menu">
+          <li><a href="#materi">Materi</a></li>
+          <li><a href="#jadwal">Jadwal</a></li>
+          <li><a href="#daftar">Daftar</a></li>
         </ul>
-        <ul>
-          CSS
+      </nav>
+    </header>
+
+    <main class="wadah">
+      <section id="materi">
+        <h2>Materi Belajar</h2>
+        <p class="pengantar">
+          Belajar menjadi fullstack web developer dimulai dari dasar yang kuat.
+        </p>
+        <p>
+          Semua materi mengacu pada dokumentasi resmi di
+          <a
+            href="https://developer.mozilla.org/id/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >MDN Web Docs</a
+          >.
+        </p>
+
+        <div class="kartu">
+          <h3>HTML</h3>
+          <p>Struktur halaman web.</p>
+        </div>
+        <div class="kartu">
+          <h3>CSS</h3>
+          <p>Tampilan halaman web.</p>
+        </div>
+        <div class="kartu">
+          <h3>JavaScript</h3>
+          <p>Perilaku halaman web.</p>
+        </div>
+
+        <ul class="daftar-materi">
+          <li>Kerangka dokumen</li>
+          <li>Selector dan warna</li>
+          <li>Box model</li>
         </ul>
-      </li>
-    </div>
+      </section>
+
+      <section id="jadwal">
+        <h2>Jadwal</h2>
+        <table>
+          <caption>
+            Jadwal Belajar Mingguan
+          </caption>
+          <thead>
+            <tr>
+              <th>Hari</th>
+              <th>Jam</th>
+              <th>Materi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Senin</td>
+              <td>20.00 - 21.00</td>
+              <td>HTML</td>
+            </tr>
+            <tr>
+              <td>Selasa</td>
+              <td>20.00 - 21.00</td>
+              <td>CSS</td>
+            </tr>
+            <tr>
+              <td>Rabu</td>
+              <td>20.00 - 21.00</td>
+              <td>CSS</td>
+            </tr>
+            <tr>
+              <td>Kamis</td>
+              <td>20.00 - 21.00</td>
+              <td>JavaScript</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="daftar">
+        <h2>Daftar</h2>
+        <form action="#">
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" name="nama" />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" />
+
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" rows="4"></textarea>
+
+          <button type="submit">Kirim</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="kaki">
+      <p>&copy; 2026 Nama Anda</p>
+    </footer>
   </body>
 </html>

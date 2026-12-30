@@ -7,12 +7,30 @@
 }
 
 body {
+  font-family:
+    "inter",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
   background-color: var(--warna-latar);
   color: var(--warna-teks);
 }
 
 h1 {
   color: var(--warna-kartu);
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.2rem;
 }
 
 /* selector elemen */
@@ -23,6 +41,7 @@ p {
 /* selector class */
 .pengantar {
   font-style: italic;
+  font-size: 1.125rem;
 }
 
 /* selector grup */
@@ -43,14 +62,4 @@ a:hover {
 
 .daftar-materi li:first-child {
   font-weight: bold;
-}
-
-p {
-  color: grey;
-}
-.pengantar {
-  color: crimson;
-}
-#materi .pengantar {
-  color: green;
 }
