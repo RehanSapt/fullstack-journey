@@ -1,9 +1,18 @@
+:root {
+  --warna-utama: #1f4e9c;
+  --warna-aksen: #e07a00;
+  --warna-teks: #222222;
+  --warna-latar: #f4f6f8;
+  --warna-kartu: #ffffff;
+}
+
 body {
-  background-color: #f4f6f8;
+  background-color: var(--warna-latar);
+  color: var(--warna-teks);
 }
 
 h1 {
-  color: darkblue;
+  color: var(--warna-kartu);
 }
 
 /* selector elemen */
@@ -19,7 +28,7 @@ p {
 /* selector grup */
 h2,
 h3 {
-  color: #1f3864;
+  color: var(--warna-utama);
 }
 
 /* selector turunan (descendant) */
