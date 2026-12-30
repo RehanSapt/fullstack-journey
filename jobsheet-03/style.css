@@ -71,6 +71,7 @@ a:hover {
   font-weight: bold;
 }
 
+/* Box */
 .kepala {
   background-color: var(--warna-utama);
   padding: 1rem, 1.5rem;
@@ -104,4 +105,92 @@ a:hover {
   text-align: center;
   padding: 1rem;
   color: #555555;
+}
+
+/* Menu, tabel,  Formulir */
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  display: inline-block;
+  margin-right: 0.75rem;
+}
+
+.menu a {
+  color: var(--warna-kartu);
+  padding: 0.25rem 0.6rem;
+}
+
+.menu a:hover,
+.menu a:focus {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--warna-kartu);
+}
+
+caption {
+  text-align: left;
+  padding: 0.5rem 0;
+  font-weight: 600;
+}
+
+th,
+td {
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid #d5dbe3;
+}
+
+thead th {
+  background-color: var(--warna-utama);
+  color: var(--warna-kartu);
+}
+
+tbody tr:nth-child(even) {
+  background-color: #eef2f7;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #8a96a3;
+  border-radius: 4px;
+  font: inherit;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+  outline: 3px solid var(--warna-aksen);
+  outline-offset: 1px;
+}
+
+button {
+  background-color: var(--warna-utama);
+  color: var(--warna-kartu);
+  border: 0;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #163a75;
 }
