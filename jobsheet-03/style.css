@@ -5,3 +5,43 @@ body {
 h1 {
   color: darkblue;
 }
+
+/* selector elemen */
+p {
+  line-height: 1.6;
+}
+
+/* selector class */
+.pengantar {
+  font-style: italic;
+}
+
+/* selector grup */
+h2,
+h3 {
+  color: #1f3864;
+}
+
+/* selector turunan (descendant) */
+.menu a {
+  text-decoration: none;
+}
+
+/* pseudo-class */
+a:hover {
+  text-decoration: underline;
+}
+
+.daftar-materi li:first-child {
+  font-weight: bold;
+}
+
+p {
+  color: grey;
+}
+.pengantar {
+  color: crimson;
+}
+#materi .pengantar {
+  color: green;
+}
